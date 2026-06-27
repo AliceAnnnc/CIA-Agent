@@ -1,0 +1,6 @@
+{
+  "name": "Claim Integrity Agents Portal",
+  "description": "CIA™ Portal — Claim Integrity Agents is an AI-Powered FWA Platform by Heydoc Health",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
